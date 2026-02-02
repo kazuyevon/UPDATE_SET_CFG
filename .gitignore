@@ -1,0 +1,10 @@
+# Fichiers de configuration sensibles
+config.data
+
+# Dossiers temporaires et cache Python
+__pycache__/
+*.py[cod]
+
+# Fichiers système
+.DS_Store
+Thumbs.db
